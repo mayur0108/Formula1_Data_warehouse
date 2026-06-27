@@ -2,7 +2,7 @@
 
 # 🏁 Formula 1 Data Warehouse Project
 
-This project implements a star-schema-based **data warehouse** for analyzing Formula 1 race and sprint results. It features structured ETL pipelines, a layered architecture (Bronze → Silver → Gold), and optimized SQL views for efficient analytics.
+This project implements a star-schema-based **data warehouse** for analyzing Formula 1 race and sprint results. It features structured ETL pipelines, a layered architecture (Bronze → Silver → Gold), and optimized SQL views for efficient analytics
 
 ## 📐 Architecture Overview
 
