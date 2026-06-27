@@ -9,7 +9,9 @@ This project implements a star-schema-based **data warehouse** for analyzing For
 The architecture follows a **layered data warehouse design**:
 - **Bronze Layer**: Raw data is injested as it is from sources.
 - **Silver Layer**: Transformed, cleaned, and normalized data.
-- **Gold Layer**: Analytical-ready star schema containing dimension and fact views.
+- **Gold Layer**: Analytical-ready star schema contagit ining dimension and fact views.
+- **LLM Integration**: Provide Filtered data to openAI API for Predective Analysis.
+
 
 ---
 
